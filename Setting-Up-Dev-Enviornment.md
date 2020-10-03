@@ -16,4 +16,4 @@ To begin we will need to set up the code base on your own machine. To do this we
 3. Type `npm install` to install all dependencies.
 
 
-# **You are now all setup on your machine! ** 👍
+# **You are now all setup on your machine!** 👍
