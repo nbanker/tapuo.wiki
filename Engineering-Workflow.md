@@ -40,7 +40,7 @@ After you have the code running on your local machine, pick an issue to work on.
 
 1. `git pull upstream master`- make sure your current branch is up to date with the upstream repository.
 2. `git checkout -b f1` - creates a new branch
-3.`git commit -m "closes #5 - adds an about section"` - When you create a commit, make sure you have an action `closes` or `updates` and the **issue number**, then a brief description of what your commit does.
+3.`git commit -m "closes #5 - adds an about section"` - When you create a commit, make sure you have an action `closes` or `updates` and the **issue number**, then a brief description of what your commit does./n
 4.`git push origin f1`- Push changes to your fork!
 
 Go to the upstream [url](https://github.com/nbanker/tapuo), and create a pull request from your fork's `f1` branch to upstream's master branch.
