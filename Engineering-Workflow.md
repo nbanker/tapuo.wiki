@@ -33,6 +33,8 @@ To get the latest code from the upstream repository, you can pull down the code:
 
 This command pulls down the code in upstream's master branch and then merges the code into the **current branch** you are on.
 
+## To Set up your development, you'll find the [instructions here](https://github.com/nbanker/tapuo/wiki/Setting-Up-Dev-Enviornment).
+
 
 ## Building a feature
 
