@@ -6,6 +6,7 @@
 
 * Cijin: 
    1. Configure next JS
+   2. Update docs
 
 10 Oct 2020 First Sprint Meeting
 
